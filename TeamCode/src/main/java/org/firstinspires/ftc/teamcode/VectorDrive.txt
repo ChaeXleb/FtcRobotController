@@ -1,0 +1,52 @@
+package org.firstinspires.ftc.teamcode;
+
+import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
+import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.util.ElapsedTime;
+public class VectorDrive extends LinearOpMode {
+
+    public static class CalculateResult{
+        public final double flbrP;
+        public final double frblP;
+
+        CalculateResult(double eVector, double fVector){
+            this.flbrP = eVector;
+            this.frblP = fVector;
+        }
+    }
+
+    private ElapsedTime timer = new ElapsedTime();
+    private DcMotor frD = null;
+    private DcMotor flD = null;
+    private DcMotor brD = null;
+    private DcMotor blD = null;
+
+    private Vect CalculatePowers(int xStart, int yStart, int xTarget, int yTarget){
+
+    }
+
+    public void runOpMode(){
+        flD = hardwareMap.get(DcMotor.class, "front_left_drive(a)");
+        frD = hardwareMap.get(DcMotor.class, "front_right_drive(b)");
+        blD = hardwareMap.get(DcMotor.class, "back_left_drive(c)");
+        brD = hardwareMap.get(DcMotor.class, "back_right_drive(d)");
+
+        flD.setDirection(DcMotor.Direction.REVERSE);
+        frD.setDirection(DcMotor.Direction.REVERSE);
+        blD.setDirection(DcMotor.Direction.FORWARD);
+        brD.setDirection(DcMotor.Direction.FORWARD);
+
+        int xStart = 0;
+        int yStart = 0;
+
+        telemetry.addData("Status", "Initialized");
+        telemetry.update();
+
+        waitForStart();
+        timer.reset();
+
+    }
+
+
+
+}
