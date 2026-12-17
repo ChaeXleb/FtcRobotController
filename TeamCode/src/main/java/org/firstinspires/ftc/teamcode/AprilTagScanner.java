@@ -55,7 +55,7 @@ public class AprilTagScanner extends LinearOpMode{
                     AprilTagClusterDetection cluster = (AprilTagClusterDetection) detection;
 
                     telemetry.addLine("MetaData");
-                    telemetry.addData("Name, ID", cluster.metadata.name, cluster.metadata.)
+                    telemetry.addData("Name, ID", cluster.metadata.name, cluster.metadata);
                 }
 
                 if(detection.ftcPose != null){

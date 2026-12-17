@@ -1,0 +1,12 @@
+package org.firstinspires.ftc.teamcode;
+
+public class CalcBalist {
+    public double computeBalistAngle(double speed, double s){
+        //угол alpha
+        return Math.atan((Math.pow(speed, 2)/ (Consts.g * s)) * (1 + Math.sqrt(1 - (2 * (Consts.g * Consts.h) / Math.pow(speed, 2)) - (Math.pow(Consts.g, 2) * Math.pow(s, 2) / Math.pow(speed, 4)))));
+    }
+    public double computeBalistDistance(double xBot, double yBot, double zBot, double xHive, double yHive, double zHive){
+        //Расстояние по прямой от точки запуска до улья S
+        return Math.sqrt((Math.pow((xHive - xBot), 2) + Math.pow((yHive - yBot), 2)) + Math.pow((zHive - Consts.hBot), 2));
+    }
+}
