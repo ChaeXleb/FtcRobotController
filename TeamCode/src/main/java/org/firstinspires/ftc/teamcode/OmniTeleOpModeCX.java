@@ -78,7 +78,7 @@ public class OmniTeleOpModeCX extends LinearOpMode {
             telemetry.addData("Status", "Runtime" + timer.toString());
             telemetry.addData("Front Left/Right", "4.2f, 4.2f", flP, frP);
             telemetry.addData("Back Left/Right", "4.2f, 4.2f", blP, brP);
-            telemetry.addData("position per X, Y, Theta", String.format(Locale.US,"%f, %f, %f", globalX, globalY, globalTheta));
+            telemetry.addData("position per X, Y, Theta", String.format(Locale.US,"%.1f, %.1f, %.1f", globalX, globalY, globalTheta));
             telemetry.update();
         }
     }
