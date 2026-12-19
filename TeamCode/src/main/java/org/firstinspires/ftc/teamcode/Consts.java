@@ -14,6 +14,7 @@ public class Consts {
     public static final double zHive2 = 2.2;
     public static final double xHive1 = 2.1;
     public static final double zHive1 = 1.39;
+    public static final double speed = 13.2;
 
 
 }
